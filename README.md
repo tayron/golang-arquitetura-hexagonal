@@ -1,21 +1,31 @@
 # Arquitetura Hexagonal
 Aplicação de produto usando arquitetura hexagonal usando golang
 
-## Coniguração
+## Configuração
 ### Subindo container docker
-```sh docker-compose up -d```
+```sh
+docker-compose up -d
+```
 
 ### Acessando o container
-```sh docker exec -it appproduct bash```
+```sh
+docker exec -it appproduct bash
+```
 
 ### Gerando mocks
 #### Instalando a biblioteca pra geração de mocks
-```sh go install github.com/golang/mock/mockgen@v1.5.0```
+```sh
+go install github.com/golang/mock/mockgen@v1.5.0
+```
 
 
-```sh mockgen -destination=application/mocks/application.go -source=application/product.go application```
+```sh
+mockgen -destination=application/mocks/application.go -source=application/product.go application
+```
 
-```sh mockgen -destination=caminho-onde-mock-sera-criado -source=caminho-da-interface-projeto nome-pacote-projeto```
+```sh
+mockgen -destination=caminho-onde-mock-sera-criado -source=caminho-da-interface-projeto nome-pacote-projeto
+```
 
 #### Criando banco de dados
 Instalando banco de dados sqlite3
